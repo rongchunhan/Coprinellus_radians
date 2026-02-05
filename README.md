@@ -1,0 +1,1 @@
+Coprinellus radians genome includes 13 distinct chromosomes. The file (Coprinellus_radians_genome_assembly-1st_part) covers the first 5 chromosomes and the the file (Coprinellus_radians_genome_assembly-2nd_part) covers the latter 8 chromosomes.
